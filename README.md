@@ -63,7 +63,7 @@ in structured network pruning and lightweight visual perception.
 ### 🏆 Awards
 
 - **1st Place, MUMU Track** — Mobile Unified Multimodal Understanding<br>
-  <sub>8th LSVOS Challenge @ ECCV 2026 &nbsp;·&nbsp; [[leaderboard]](https://www.codabench.org/competitions/17842/#/results-tab) [[code]](https://github.com/Dayoung-Kil/EUMU) [[weights]](https://huggingface.co/Dayoung-space/EUMU)</sub>
+  <sub>8th LSVOS Challenge @ ECCV 2026
 - **2nd Place, Track 3** — AI Generated Images Detection<br>
   <sub>2026 IEEE Low-Power Computer Vision Challenge · ECV Workshop @ CVPR 2026, Denver · Team *SSUPER_POWER* · sponsored by Qualcomm</sub>
 - **부총리 겸 과학기술정보통신부 장관상** — 2025 자율주행 인공지능 챌린지 (Semantic Segmentation) · 2025.11
