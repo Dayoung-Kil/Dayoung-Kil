@@ -16,9 +16,9 @@
 
 ### 🧑‍💻 About Me
 
-I am a Ph.D. student at the Machine Intelligence Lab (MI Lab), Soongsil University, advised by Professor Seong-heum Kim.  
-My research focuses on efficient computer vision and multimodal learning, particularly practical vision-language models and AI-generated image detection.
+I am a Ph.D. student at the **Machine Intelligence Lab (MI Lab), Soongsil University**, advised by **Professor Seong-heum Kim**.
 
+My research focuses on **efficient computer vision** and **multimodal AI**, with current work on **vision-language models** and **AI-generated image detection**.
 <br>
 
 <!--
