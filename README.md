@@ -16,18 +16,8 @@
 
 ### 🧑‍💻 About Me
 
-I'm a Ph.D. student at the **Visual Intelligence and Platform (VIP) Lab**,
-Soongsil University.
+I am a Ph.D. student at the Machine Intelligence Lab (MI Lab), Soongsil University, advised by Professor Seong-heum Kim. My research focuses on efficient computer vision and multimodal learning, including practical and reliable vision-language models and AI-generated image detection.
 
-My work lives at the **accuracy–compute frontier**: how far can large vision
-and multimodal models be pushed under real compute and latency budgets without
-giving up capability? I currently focus on **token pruning and efficient
-inference for Large Vision-Language Models (LVLMs)**, extending my earlier work
-in structured network pruning and lightweight visual perception.
-
-- 🔭 Currently working on efficient inference for **LVLMs / Multimodal LLMs**
-- 🌱 Foundations in **structured pruning** & **lightweight architectures**
-- 💬 Happy to chat about anything in **efficient deep learning**
 
 <br>
 
